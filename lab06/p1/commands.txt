@@ -1,0 +1,26 @@
+ping
+ping abc
+
+count
+count a b c
+count a
+count a             b
+   count a             b   
+
+times
+times
+times abc
+
+echo Hello Rust
+eoch Hi Rust
+TIMES
+pign
+invalidcommand
+ping
+
+stop
+ping 
+ping 
+ping 
+ping 
+TiMEs
